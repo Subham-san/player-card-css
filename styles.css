@@ -1,0 +1,78 @@
+body{
+  background-image: url(1304305.jpeg);
+}
+.logo{
+  display:block;
+  position: fixed;
+  justify-content: center;
+  display: flex;
+}
+.player{
+  text-align: center;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  text-shadow: 3px 3px 5px red;
+}
+/* Container to center the box perfectly on the screen */
+.card-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh; /* Adjust this depending on your layout height */
+    width: 100%;
+}
+
+/* The actual player ID card */
+.player-card {
+    background: rgba(186, 46, 54, 0.85); /* Valorant-themed red with slight transparency */
+    border: 3px solid #ffffff; /* Sharp white border */
+    border-radius: 0px; /* Kept sharp/square for that tactical look, or use 4px for slight roundness */
+    width: 380px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    color: #ffffff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Use a clean sans-serif font */
+    overflow: hidden;
+}
+
+/* Header area inside the box */
+.card-header {
+    background-color: #ffffff;
+    color: #ba2e36; /* Inverted: Red text on white background */
+    padding: 15px;
+    text-align: center;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.card-header h2 {
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+/* Body area inside the box */
+.card-body {
+    padding: 25px;
+    font-size: 1.1rem;
+    letter-spacing: 1px;
+    line-height: 1.6;
+}
+h2{
+  text-align: center;
+  border: 5px solid #ba2e36;
+  display: block;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+#me{
+  text-align: center;
+  border: 5px solid #ba2e36;
+  display: block;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  text-shadow: 3px 3px 5px red;
+  color: white; 
+}
+
+img:hover{
+  background-color: #ba2e36;
+}
+img:active{
+  background-color: white;
+}
